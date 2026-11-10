@@ -45,8 +45,11 @@ exam-system/
 │           ├── teacher/        教师页面
 │           └── student/        学生页面
 ├── sql/exam_system.sql         建库建表与初始化数据
+├── DEPLOY.md                   完整部署文档
 └── start.ps1                   一键启动脚本
 ```
+
+完整部署步骤（含数据库初始化、后端/前端启动、常见问题）见 [DEPLOY.md](DEPLOY.md)。
 
 ## 环境要求
 
